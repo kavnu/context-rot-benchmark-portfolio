@@ -1,0 +1,5 @@
+{"run_id": "20261122-182419", "kind": "calibrate", "rerank_calls": 0, "embed_tokens": 0, "retries": 0, "other_usd": 0.001919, "embed_cost_usd": 0.0}
+{"run_id": "20261122-182419", "kind": "rag_grid", "rerank_calls": 0, "embed_tokens": 109627, "retries": 0, "other_usd": 0.0, "embed_cost_usd": 0.002193}
+{"run_id": "20261122-182419", "kind": "run", "rerank_calls": 0, "embed_tokens": 82617, "retries": 1, "other_usd": 0.0, "embed_cost_usd": 0.001652}
+{"run_id": "20261123-115720", "kind": "prebuild", "rerank_calls": 0, "embed_tokens": 0, "retries": 0, "other_usd": 0.0, "embed_cost_usd": 0.0}
+{"run_id": "20261123-120514", "kind": "prebuild", "rerank_calls": 0, "embed_tokens": 0, "retries": 0, "other_usd": 0.0, "embed_cost_usd": 0.0}

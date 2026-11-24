@@ -47,4 +47,4 @@ The plan lists every phase, its "done when" check and how to read the results.
 
 ## Team
 
-Ajay (research and experiment design), Prabhnoor (report), Kavan (demo), Vithursh (slides, video, evaluation research).
+Ajay, Prabhnoor, Kavanraj, Vithursh.

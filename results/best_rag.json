@@ -1,0 +1,10 @@
+{
+ "params": {
+  "k": 1,
+  "chunking": 1200,
+  "method": "bm25",
+  "rerank": false
+ },
+ "hit_at_k": 1.0,
+ "top_hit_at_k": 1.0
+}
